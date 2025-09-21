@@ -55,7 +55,7 @@ class Elephant extends Animal{
     _trunklength= newtrunklength;
   }
   void makesound(){
-    print('Eliphant  ');
+    print('Eliphant is big ');
   }
 }
 

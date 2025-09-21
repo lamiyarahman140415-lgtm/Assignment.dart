@@ -62,7 +62,7 @@ class Elephant extends Animal{
 void main(){
   List<Animal> Animals =[
     Lion('African lion',26.5),
-    Parrot(' Green Grey',-5),
+    Parrot(' Green Grey',100),
     Elephant('African elephant', '2.5 meter'),
   ];
   for(var Animal in Animals) {
